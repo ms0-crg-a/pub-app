@@ -1,0 +1,7 @@
+{
+  "name": "pub-app",
+  "version": "0.0.1",
+  "private": true,
+  "description": "lab service",
+  "devDependencies": { "eslint": "^9.12.0" }
+}
