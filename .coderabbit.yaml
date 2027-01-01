@@ -1,3 +1,7 @@
 reviews:
   auto_approvals:
     enabled: true
+  auto_review:
+    enabled: true
+    base_branches: [".*"]
+    drafts: true
