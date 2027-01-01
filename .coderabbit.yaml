@@ -1,6 +1,10 @@
+knowledge_base:
+  automatic_linking_mode: auto
+  learnings:
+    scope: auto
 reviews:
+  profile: assertive
+  review_details: true
   auto_review:
     enabled: true
     base_branches: [".*"]
-  pre_merge_checks:
-    enabled: true
