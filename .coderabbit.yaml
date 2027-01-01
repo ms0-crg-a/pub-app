@@ -2,3 +2,16 @@ reviews:
   profile: chill
   auto_review:
     enabled: true
+  auto_approvals:
+    enabled: true
+    allow_author_approval: false
+    max_merge_risk: low
+    overrides:
+      - paths: ["src/**"]
+        enabled: false
+  pre_merge_checks:
+    override_requested_reviewers_only: true
+    custom_checks:
+      - name: "No TODO marker"
+        mode: error
+        instructions: "Fail if a changed file contains the text TODO-R0103. Pass otherwise."
