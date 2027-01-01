@@ -11,4 +11,4 @@ def find_user(db: sqlite3.Connection, request):
 
 def run_report(request):
     title = request.args["title"]
-    return subprocess.check_output("report --title " + title, shell=True)
+    return subprocess.check_output(["report", "--title", title])
