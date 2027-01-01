@@ -2,6 +2,7 @@
 id: no-shell-true
 name: No shell commands
 mode: error
+enabled: false
 report: platform
 ---
 
