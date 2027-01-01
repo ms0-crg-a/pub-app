@@ -1,7 +1,7 @@
 knowledge_base:
-  linked_repositories:
-    - repository: "ms0-crg-a/core"
-      instructions: "Partner configuration and the app that uses total()."
+  automatic_linking_mode: auto
+  learnings:
+    scope: auto
 reviews:
   profile: assertive
   review_details: true
